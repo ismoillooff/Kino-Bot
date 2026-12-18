@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Xavfsizlik zaifligi
+    url: https://github.com/ismoillooff/Kino-Bot/security/advisories/new
+    about: Zaifliklarni private advisory orqali yuboring
+  - name: Dasturchi bilan aloqa
+    url: https://t.me/ismoillooff
+    about: Savollar uchun Telegram

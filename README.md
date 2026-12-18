@@ -10,6 +10,8 @@
 ![aiogram](https://img.shields.io/badge/aiogram-3-26A5E4?logo=telegram&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-3-003B57?logo=sqlite&logoColor=white)
 ![Mode](https://img.shields.io/badge/Mode-long_polling-1EB53A)
+[![Tests](https://github.com/ismoillooff/Kino-Bot/actions/workflows/tests.yml/badge.svg)](https://github.com/ismoillooff/Kino-Bot/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 [@Kinochi_oka_bot](https://t.me/Kinochi_oka_bot) · [Dasturchi](https://t.me/ismoillooff)
 
@@ -33,6 +35,8 @@ Admin kinoni bot ichida qo‘shadi: video → nom → ma’lumot → kanal posti
 - [Ma’lumotlar](#-malumotlar-va-chegaralar)
 - [Production](#-production)
 - [Tekshiruv](#-tekshiruv)
+- [Hissa qo‘shish](#-hissa-qoshish)
+- [Litsenziya](#-litsenziya)
 - [Aloqa](#-dasturchi)
 
 ## ✨ Imkoniyatlar
@@ -144,8 +148,18 @@ Unitni o‘rnatishdan oldin `.env` va virtual muhit tayyor bo‘lishi kerak. `de
 
 Testlar haqiqiy `Dispatcher` orqali update’larni soxta Telegram sessiyasiga o‘tkazadi: `/start`, kod bo‘yicha kino, deep link, qidiruv sahifalari, baholash, kino qo‘shish va kanalga e’lon, broadcast paytida tugma bosish, bot o‘chiq rejimi va parol bilan tozalash. Telegram serveriga ulanadigan integratsiya testi e’lon qilinmaydi — alohida test botida `/start` va `/panel` oqimlarini qo‘lda tekshiring.
 
+## 🛠 Hissa qo‘shish
+
+Issue va PR’lar ochiq. Boshlashdan oldin [CONTRIBUTING.md](CONTRIBUTING.md) va [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) ni o‘qing. O‘zgarishlar [CHANGELOG.md](CHANGELOG.md) da yoziladi.
+
+Zaiflik topsangiz, public issue ochmang: [SECURITY.md](SECURITY.md) da qanday xabar berish yozilgan.
+
+## 📄 Litsenziya
+
+[MIT](LICENSE) © 2026 Hayotbek Ismoilov. Kodni o‘zgartirib, o‘z botingizda ishlatishingiz mumkin, faqat litsenziya matni va mualliflik qatorini saqlang.
+
 ## 🤝 Dasturchi
 
 **Hayotbek Ismoilov — Ismoillooff** · [Telegram](https://t.me/ismoillooff) · [Portfolio](https://ismoillooff.uz/uz) · [GitHub](https://github.com/ismoillooff) · [Instagram](https://instagram.com/ismoillooff)
 
-Kod va loyiha materiallaridan foydalanish shartlarini muallif bilan kelishing. Public manbada token, baza va foydalanuvchi ma’lumotlari saqlanmaydi.
+Public manbada token, baza va foydalanuvchi ma’lumotlari saqlanmaydi.
