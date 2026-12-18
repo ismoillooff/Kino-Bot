@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Runtime data
+*.db
+*.db-journal
+data/
+bot.log
+*.csv
+
+# Original single-file version (contains a hardcoded token)
+legacy/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

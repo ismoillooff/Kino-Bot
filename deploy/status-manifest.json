@@ -1,0 +1,25 @@
+{
+  "id": "kino-bot",
+  "kind": "standalone",
+  "name": {"uz": "Kino Bot", "ru": "Kino Bot"},
+  "description": {
+    "uz": "Kino kodi bo'yicha video yuboruvchi va majburiy obunani tekshiruvchi bot",
+    "ru": "Бот, отправляющий фильмы по коду и проверяющий обязательную подписку"
+  },
+  "units": ["kino-bot.service"],
+  "components": [
+    {
+      "id": "kino-bot",
+      "kind": "bot",
+      "icon": "bot",
+      "criticality": "normal",
+      "name": {"uz": "Telegram bot", "ru": "Telegram-бот"},
+      "description": {"uz": "@Kinochi_oka_bot", "ru": "@Kinochi_oka_bot"},
+      "checks": [
+        {"type": "systemd", "unit": "kino-bot.service"},
+        {"type": "telegram", "unit": "kino-bot.service"}
+      ],
+      "added": "2026-12-18"
+    }
+  ]
+}

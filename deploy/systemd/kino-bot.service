@@ -1,0 +1,13 @@
+[Unit]
+Description=Kino bot (@Kinochi_oka_bot, kino kodlari bo'yicha video yuboruvchi bot)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/root/Telegram-Bots/Kino-Bot
+ExecStart=/root/Telegram-Bots/Kino-Bot/venv/bin/python main.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
